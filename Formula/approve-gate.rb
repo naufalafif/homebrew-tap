@@ -2,9 +2,9 @@ class ApproveGate < Formula
   desc "Fingerprint approval (Touch ID or phone) for risky CLI commands"
   homepage "https://github.com/naufalafif/approve-gate"
   url "https://github.com/naufalafif/approve-gate.git",
-      tag:      "v0.7.2",
-      revision: "d16d80c0692b13392f906c15f1f5fc4f59372d7b"
-  version "0.7.2"
+      tag:      "v0.8.0",
+      revision: "ac009b094bfa19c857212a8898b4162780cd6390"
+  version "0.8.0"
 
   depends_on :macos
 
